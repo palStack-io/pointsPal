@@ -1,13 +1,30 @@
-<div align="center">
-  <h1>pointsPal</h1>
-  <p><strong>An open database of credit card rewards: earn rates, caps and point values.</strong></p>
+<h1 align="center">pointsPal</h1>
 
-  <p>
-    <a href="https://github.com/palStack-io/pointsPal/actions/workflows/validate.yml"><img alt="Validate" src="https://github.com/palStack-io/pointsPal/actions/workflows/validate.yml/badge.svg"></a>
-    <a href="https://github.com/palStack-io/pointsPal/tree/main/programs"><img alt="Programs" src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/palStack-io/pointsPal/main/dist/index.json&query=$.count&label=programs&color=15803d"></a>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
-  </p>
-</div>
+<p align="center">
+  <strong>An open database of credit card rewards: earn rates, caps and point values.</strong><br>
+  One JSON file per card, checked on every pull request, compiled into one file anyone can use.
+</p>
+
+<p align="center">
+  <a href="https://github.com/palStack-io/pointsPal/actions/workflows/validate.yml"><img alt="Validate" src="https://github.com/palStack-io/pointsPal/actions/workflows/validate.yml/badge.svg"></a>
+  <a href="https://github.com/palStack-io/pointsPal/tree/main/programs"><img alt="Programs" src="https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/palStack-io/pointsPal/main/dist/index.json&query=$.count&label=programs&color=15803d"></a>
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-15803d"></a>
+  <a href="https://discord.gg/mcgcp7RdYs"><img alt="chat: Discord" src="https://img.shields.io/badge/chat-Discord-555"></a>
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/palStack-io/pointsPal/main/dist/programs.json"><img alt="Get the data" src="https://img.shields.io/badge/Get%20the%20data-programs.json-15803d?style=for-the-badge"></a>
+  &nbsp;
+  <a href="https://github.com/palStack-io/pointsPal/tree/main/programs"><img alt="Browse the cards" src="https://img.shields.io/badge/Browse%20the%20cards-programs-15803d?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="#use-the-data">Use the data</a> &middot;
+  <a href="#schema-reference">Schema</a> &middot;
+  <a href="#contributing">Contributing</a> &middot;
+  <a href="https://github.com/palStack-io/finpal-core">finPal</a> &middot;
+  <a href="https://palstack.io">palStack.io</a>
+</p>
 
 pointsPal is a structured, open dataset of US credit card rewards programs: what each card earns per category,
 spending caps and when they reset, transfer partners, and what a point is worth. Each card is one JSON file,
